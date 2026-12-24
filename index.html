@@ -80,7 +80,7 @@ document.querySelectorAll('.t').forEach((el,i)=>{
 status();
 q('#d').addEventListener('close',()=>q('#d video').pause());
 for(let i=0;i<35;i++){const n=document.createElement('i');n.className='neve';n.style.cssText=`left:${Math.random()*96}%;animation-duration:${6+Math.random()*7}s;animation-delay:-${Math.random()*12}s`;document.body.append(n)}
-document.querySelector('[aria-label="Presente"]').addEventListener('click',()=>{
+document.querySelector('[aria-label="Estrela: carta"]').addEventListener('click',()=>{
  if(document.getElementById('musica'))return;
  const f=document.createElement('iframe');f.id='musica';f.title='Tanto Faz, Luan Santana';
  f.allow='autoplay; encrypted-media';f.referrerPolicy='strict-origin-when-cross-origin';
